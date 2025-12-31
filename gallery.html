@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Our Memories</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<canvas id="sparkleCanvas"></canvas>
+<div class="emoji-container"></div>
+
+<div class="container">
+    <h1>Memories i have 💞</h1>
+
+    <div class="gallery">
+        <div class="card">
+            <img src="images/pic1.jpeg">
+            <button onclick="playSong('music/song1.mp3')">Play Song 🎵</button>
+        </div>
+        <div class="card">
+            <img src="images/pic2.jpeg">
+            <button onclick="playSong('music/song2.mp3')">Play Song 🎵</button>
+        </div>
+        <div class="card">
+            <img src="images/pic3.jpeg">
+            <button onclick="playSong('music/song4.mp3')">Play Song 🎵</button>
+        </div>
+    </div>
+
+    <button onclick="goNext('proposal.html')">Next ➜</button>
+</div>
+
+<audio id="audioPlayer"></audio>
+<script src="js/script.js"></script>
+</body>
+</html>
